@@ -30,3 +30,12 @@ aside{background:#def5f1;border-radius:1rem;padding:1.25rem}
 footer{border-top:1px solid #d6e0e2;padding-bottom:2.3rem}
 footer span{margin-right:auto}
 @media(max-width:720px){.hero,.features{grid-template-columns:1fr}.hero img{height:19rem;object-position:50% 40%}.features{padding:2rem .5rem}nav,footer{font-size:.87rem}.brand{font-size:1.05rem}.brand img{width:2rem;height:2rem}article{padding:1.5rem 0}}
+.studio h1{width:min(90%,68rem);margin:1rem auto 1.6rem;font-size:clamp(2rem,4vw,3rem)}
+.studio .brand::before{content:"";width:1.75rem;height:1.75rem;background:#10304b;border-radius:50%;box-shadow:inset -.55rem -.25rem #ffdc7f}
+.studio .hero{margin-bottom:2.5rem}
+.intro{padding:clamp(1.7rem,5vw,4rem);align-self:center}
+.intro h2{font-size:clamp(2.2rem,5vw,4rem);margin:1rem 0}
+.intro .eyebrow{font-size:.8rem}
+.links{display:flex;flex-wrap:wrap;gap:1.3rem;margin-top:1.4rem}
+.links a{color:white}
+@media(min-width:721px){.studio .hero img{max-height:30rem}}
