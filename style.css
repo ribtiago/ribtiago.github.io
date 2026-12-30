@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+:root{color:#10304b;background:#fffcf5;font:1.06rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body,h1,h2,p{margin:0}
+a{color:#076864;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #ee9628;outline-offset:5px}
+nav,footer,.hero,article,.features{width:min(90%,68rem);margin:auto}
+nav,footer,.brand{display:flex;align-items:center;gap:clamp(.8rem,3vw,2rem)}
+nav,footer{padding:1.5rem 0;font-size:.95rem;font-weight:600;flex-wrap:wrap}
+nav a,.brand{text-decoration:none;color:inherit}
+nav a:hover{text-decoration:underline}
+.brand{font-size:1.18rem;letter-spacing:-.04em;margin-right:auto;gap:.55rem;font-weight:800}
+.brand img{border-radius:26%;width:2.4rem;height:2.4rem}
+.hero{background:#102f50;color:white;display:grid;grid-template-columns:1.15fr 1fr;border-radius:2rem;overflow:hidden}
+.hero section{padding:clamp(2rem,6vw,5rem);align-self:center}
+.hero img{height:100%;width:100%;object-fit:cover;min-height:0;max-height:37rem}
+.eyebrow{font-weight:750;color:#006962;font-size:.8rem;letter-spacing:.13em;text-transform:uppercase}
+.hero .eyebrow{color:#ffdc7f}
+h1,h2{letter-spacing:-.045em;line-height:1.08}
+h1{font-size:clamp(2.5rem,6vw,4.7rem);margin:1rem 0 1.4rem}
+.hero p{color:#d8eaf7;font-size:1.14rem}
+.cta{display:inline-block;background:#ffdc7f;border-radius:1rem;color:#102f50;padding:.8rem 1.25rem;font-weight:750;text-decoration:none;margin-top:1.6rem}
+.cta:hover{background:#ffedbc}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;padding:3rem 1rem}
+h2{font-size:1.42rem;margin-bottom:.75rem}
+article{max-width:42rem;padding:3.5rem 0}
+article h1{font-size:clamp(2.4rem,6vw,3.8rem)}
+article h2{margin-top:2.1rem}
+article p{margin-block:1rem;overflow-wrap:anywhere}
+aside{background:#def5f1;border-radius:1rem;padding:1.25rem}
+footer{border-top:1px solid #d6e0e2;padding-bottom:2.3rem}
+footer span{margin-right:auto}
+@media(max-width:720px){.hero,.features{grid-template-columns:1fr}.hero img{height:19rem;object-position:50% 40%}.features{padding:2rem .5rem}nav,footer{font-size:.87rem}.brand{font-size:1.05rem}.brand img{width:2rem;height:2rem}article{padding:1.5rem 0}}
